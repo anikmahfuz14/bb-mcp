@@ -8,7 +8,7 @@
   },
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["BBMcp"] }],
   // Create with: npx wrangler kv namespace create OAUTH_KV  (paste the id below)
-  "kv_namespaces": [{ "binding": "OAUTH_KV", "id": "REPLACE_WITH_KV_ID" }],
+  "kv_namespaces": [{ "binding": "OAUTH_KV", "id": "0004f3b1d3ec450ab6dc22eceb8b9e79" }],
   "vars": {
     "BB_BASE_URL": "https://api.bots.business",
     "BB_AUTH_HEADER": "Authorization",
